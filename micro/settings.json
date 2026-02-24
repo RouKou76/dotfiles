@@ -1,0 +1,22 @@
+{
+  "*.asm": {
+    "tabsize": 2
+  },
+  "*.ml": {
+    "tabsize": 2
+  },
+  "*.nix": {
+    "tabsize": 2
+  },
+  "colorcolumn": 80,
+  "colorscheme": "gruvbox",
+  "ft:asm": {
+    "commenttype": "; %s"
+  },
+  "makefile": {
+    "tabstospaces": false
+  },
+  "mkparents": true,
+  "tabsize": 4,
+  "tabstospaces": true
+}

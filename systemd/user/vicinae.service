@@ -1,0 +1,17 @@
+[Install]
+WantedBy=graphical-session.target
+
+[Service]
+Environment=USE_LAYER_SHELL=1
+ExecStart=/nix/store/bbcv0bl9qr8gqhhqc1mx8aphh2xmm6ya-vicinae/bin/vicinae server
+KillMode=process
+Restart=always
+RestartSec=5
+Type=simple
+
+[Unit]
+After=graphical-session.target
+BindsTo=graphical-session.target
+Description=Vicinae server daemon
+Documentation=https://docs.vicinae.com
+PartOf=graphical-session.target

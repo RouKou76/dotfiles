@@ -1,0 +1,71 @@
+{
+	"setSpellingLang": true,
+	"accountId": "AB6PHcGGv1hUezj9YKDVVn1Fyzz7HkFGzHs5LG27roogKUmj",
+	"account": {
+		"AB6PHcGGv1hUezj9YKDVVn1Fyzz7HkFGzHs5LG27roogKUmj": {
+			"spaceId": "bafyreiats7qgbpwwbtrk22fx3t46wi7f5qmn67yyxu4njexj7wcgzwsawe.9zdsytethjjz"
+		}
+	},
+	"sidebarData": {
+		"left": {
+			"width": 284,
+			"isClosed": true
+		},
+		"subLeft": {
+			"width": 336,
+			"isClosed": false
+		},
+		"right": {
+			"width": 336,
+			"isClosed": true
+		}
+	},
+	"space": {
+		"bafyreiats7qgbpwwbtrk22fx3t46wi7f5qmn67yyxu4njexj7wcgzwsawe.9zdsytethjjz": {
+			"scroll": {
+				"sidebarWidget": {
+					"": 0
+				}
+			},
+			"widgetSections": [
+				{
+					"id": 0,
+					"isClosed": false,
+					"isHidden": false
+				},
+				{
+					"id": 1,
+					"isClosed": false,
+					"isHidden": false
+				},
+				{
+					"id": 2,
+					"isClosed": false,
+					"isHidden": false
+				},
+				{
+					"id": 3,
+					"isClosed": true,
+					"isHidden": false
+				},
+				{
+					"id": 4,
+					"isClosed": false,
+					"isHidden": false
+				}
+			],
+			"lastOpenedObject": {}
+		}
+	},
+	"popupExport": {
+		"format": 0,
+		"zip": false,
+		"nested": false,
+		"files": false,
+		"archived": false,
+		"json": true,
+		"landscape": false,
+		"printBackground": false,
+		"pageSize": "A4"
+	}
+}

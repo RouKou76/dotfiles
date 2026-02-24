@@ -1,0 +1,11 @@
+[
+  {
+    "command": "editor.action.commentLine",
+    "key": "ctrl+q",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "command": "workbench.action.files.saveFiles",
+    "key": "ctrl+s"
+  }
+]

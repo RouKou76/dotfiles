@@ -1,0 +1,14 @@
+[Unit]
+Description=Initialize Wallpaper
+PartOf=graphical-session.target
+After=swaync.service
+
+[Service]
+Type=oneshot
+ExecStart=/home/gleb/.config/scripts/init-wallpaper.sh
+Environment=HOME=/home/gleb
+Environment=XDG_RUNTIME_DIR=%t
+Environment=WAYLAND_DISPLAY=%eWAYLAND_DISPLAY
+
+[Install]
+WantedBy=default.target

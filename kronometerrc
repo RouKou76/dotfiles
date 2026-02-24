@@ -1,0 +1,11 @@
+[General]
+menuBarNeverShown=false
+
+[MainWindow]
+1366x768 screen: Height=768
+1366x768 screen: Width=1366
+1366x768 screen: Window-Maximized=true
+MenuBar=Disabled
+State=AAAA/wAAAAD9AAAAAAAAAloAAAEtAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAWAG0AYQBpAG4AVABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAA
+StatusBar=Disabled
+ToolBarsMovable=Disabled

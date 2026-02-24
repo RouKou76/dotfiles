@@ -1,0 +1,13 @@
+{
+    "security.workspace.trust.untrustedFiles": "open",
+    "workbench.colorTheme": "monokai-dark-pro-colorful",
+    "gigacode.showCompletionsInline": true,
+    "workbench.editor.editorActionsLocation": "titleBar",
+    "chat.disableAIFeatures": true,
+    "editor.fontFamily": "'maple mono', monospace",
+    "editor.codeLensFontFamily": "maple mono",
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    }
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+"http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<Menu>
+  <Name>Applications</Name>
+  <Menu>
+    <Name>wine-wine</Name>
+    <Directory>wine-wine.directory</Directory>
+  <Menu>
+    <Name>wine-Programs</Name>
+    <Directory>wine-Programs.directory</Directory>
+  <Menu>
+    <Name>wine-Programs-1C Enterprise 8 (training version)</Name>
+    <Directory>wine-Programs-1C Enterprise 8 (training version).directory</Directory>
+  <Menu>
+    <Name>wine-Programs-1C Enterprise 8 (training version)-More</Name>
+    <Directory>wine-Programs-1C Enterprise 8 (training version)-More.directory</Directory>
+  <Menu>
+    <Name>wine-Programs-1C Enterprise 8 (training version)-More-8.3.27.1688</Name>
+    <Directory>wine-Programs-1C Enterprise 8 (training version)-More-8.3.27.1688.directory</Directory>
+    <Include>
+      <Filename>wine-Programs-1C Enterprise 8 (training version)-More-8.3.27.1688-1C Enterprise (thin client).desktop</Filename>
+    </Include>
+  </Menu>
+  </Menu>
+  </Menu>
+  </Menu>
+  </Menu>
+</Menu>

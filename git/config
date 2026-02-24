@@ -1,0 +1,38 @@
+[color]
+	ui = true
+
+[core]
+	excludesFile = "/home/gleb/.config/git/.gitignore"
+	pager = delta
+	pages = less
+
+[delta]
+	diff-so-fancy = true
+	line-numbers = true
+	navigate = true
+	side-by-side = true
+
+[diff]
+	colorMoved = default
+
+[gpg]
+	format = openpgp
+[init]
+	defaultBranch = "main"
+
+[interactive]
+	diffFilter = delta --color-only
+
+[merge]
+	conflictstyle = diff3
+
+[pull]
+	ff = "only"
+
+[url "git@github.com:"]
+	insteadOf = "gh:"
+	insteadOf = "https://github.com/"
+
+[user]
+	email = "smirnovg2005@gmail.com"
+	name = "gleb"

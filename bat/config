@@ -1,0 +1,3 @@
+--map-syntax='/home/gleb/.config/ghostty/config:Ghostty Config'
+--pager='less -FR'
+--theme=gruvbox-dark

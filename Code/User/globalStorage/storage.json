@@ -1,0 +1,104 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "17f68f793a15c34741d95ae35eb9433791d5bd1ff1171b8cbac9df747f83539f",
+    "telemetry.devDeviceId": "2fd69e66-4bde-4f0c-9b01-c5d81d5d98e3",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/gleb/Study/websites/portfolio"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1771742135336"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/gleb/Study/websites/portfoliovue": "__default__profile__",
+            "file:///home/gleb/Study/websites/portfoliovue/portfolio_vue": "__default__profile__",
+            "file:///home/gleb/Study/websites/first-site": "__default__profile__",
+            "file:///home/gleb/Study/websites/portfolio": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 42,
+            "activityBarWidth": 48,
+            "sideBarWidth": 201,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/gleb/Study/websites/portfolio",
+            "backupPath": "/home/gleb/.config/Code/Backups/5750c3b1020e7f94552b548388eaa46d",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 683,
+                "height": 740,
+                "zoomLevel": -1
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 201,
+            "auxiliaryBarWidth": 9007199254740991,
+            "workspaces": {
+                "32a9ce4736c39778302de59d5a9b9c91": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "754456f35b3367194ffa9c9723c008b6": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "b9e38230a717afe2459b7398acc91a6e": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "edd2f12af6c6cfd60f23bd7cb52995e1": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    },
+    "userDataProfiles": [
+        {
+            "location": "51760e3e",
+            "name": "RouKou76",
+            "useDefaultFlags": {}
+        }
+    ]
+}
