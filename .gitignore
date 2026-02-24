@@ -48,6 +48,7 @@ dconf/user
 **/editSessions.log
 **/output_*/**
 
+**/pulse/cookie
 **/qBittorrent/rss/**
 **/obs-studio/logs/**
 **/obs-studio/profiler_data/**
