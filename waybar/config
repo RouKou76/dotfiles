@@ -159,7 +159,8 @@
       },
       "format-muted": "<span foreground='#458588'>  </span> {volume}%",
       "on-click": "pamixer -t",
-      "on-click-right": "pavucontrol",
+      //"on-click-right": "pavucontrol",
+      "on-click-right": "GTK_THEME=Adwaita:dark pavucontrol",
       "scroll-step": 2
     },
     "tray": {

@@ -10,9 +10,31 @@
 
 {
    "$schema": "https://vicinae.com/schemas/config.json",
+   "font": {
+      "normal": {
+         "family": "JetBrains Maple Mono"
+      }
+   },
    "theme": {
       "dark": {
          "name": "evergarden-winter"
+      }
+   },
+   "telemetry": {
+      "system_info": false
+   },
+   "providers": {
+      "clipboard": {
+         "preferences": {
+            "monitoring": true
+         }
+      },
+      "theme": {
+         "entrypoints": {
+            "set": {
+               "enabled": true
+            }
+         }
       }
    }
 }

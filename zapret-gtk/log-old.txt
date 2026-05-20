@@ -1,0 +1,17 @@
+[2026-05-20 18:14:47] Application started (v0.4.0)
+[2026-05-20 18:15:11] Installation command issued. Re-download: false, Set DNS: false
+[2026-05-20 18:15:11] --- Installer Script Content ---
+#!/bin/sh
+set -e
+exec 2>&1
+echo "STATUS:CONFIGURING"
+if [ -f "/etc/dnscrypt-proxy/dnscrypt-proxy.toml" ]; then
+  sed -i "40s/^listen_addresses = \['127\.0\.0\.1:53'\]$/listen_addresses = ['127.0.0.1:53', '[::1]:53']/" /etc/dnscrypt-proxy/dnscrypt-proxy.toml
+fi
+echo "STATUS:FINALIZING"
+systemctl restart NetworkManager
+systemctl enable dnscrypt-proxy.service
+systemctl start dnscrypt-proxy.service
+
+--------------------------------
+[2026-05-20 18:15:16] Installation failed: Process failed (Code: 127). Permission denied or unknown error.

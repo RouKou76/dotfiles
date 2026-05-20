@@ -1,6 +1,13 @@
+# === Системные и конфигурационные исключения ===
 Happ.conf
 **/Happ/**
+dconf/user
+**/pulse/cookie
+
+# === Кэш браузеров, Electron-приложений и VS Code ===
 **/Cache/**
+**/Cache_*/**
+**/CacheStorage/**
 **/Code Cache/**
 **/GPUCache/**
 **/DawnGraphiteCache/**
@@ -9,55 +16,73 @@ Happ.conf
 **/CachedData/**
 **/CachedExtensionVSIXs/**
 **/CachedProfilesData/**
+**/YandexMusic/Cache/**
+**/index-dir/**
+**/Leveldb/**
 
-dconf/user
-**/logs/**
-**/*.log
-**/Crashpad/**
-
+# === Базы данных, локальные хранилища и стейты ===
 **/*.db
 **/*.db-shm
 **/*.db-wal
 **/*.ldb
+**/*.vscdb
+**/*.vscdb.backup
 **/objectstore/**
 **/spaceStoreNew/**
 **/IndexedDB/**
 **/Local Storage/**
 **/Session Storage/**
 **/WebStorage/**
+**/shared_proto_db/**
 
+# === Логи, дампы и трекинги ===
+**/logs/**
+**/*.log
+**/*.journal
+**/*.old
+**/*.bak
+**/editSessions.log
+**/output_*/**
+**/Crashpad/**
+**/obs-studio/logs/**
+**/obs-studio/profiler_data/**
+**/YandexMusic/File System/**
+
+# === Служебные, блокировки и PID-файлы ===
+**/LOCK
+**/Singleton*
+**/*.lock
+**/lockfile
+**/CURRENT
+**/MANIFEST-*
+
+# === Телеметрия ===
+**/telemetry/**
+**/metrics.cfg
+**/go/telemetry/**
+
+# === Секреты, Токены, Сессии и Приватные данные (КРИТИЧЕСКИ ВАЖНО) ===
 **/device.key
 **/machineid
 **/client_id
 **/Cookies*
 **/TransportSecurity
 **/Trust Tokens*
+anytype/.updaterId
+**/Local State
+**/Preferences
+**/fish/fish_variables
 
-**/LOCK
-**/Singleton*
-**/*.lock
-**/CURRENT
-**/MANIFEST-*
-
-**/telemetry/**
-**/metrics.cfg
-**/go/telemetry/**
-
+# === Тяжелые папки приложений (Бэкапить настройки, а не бинарники) ===
 **/User/History/**
 **/workspaceStorage/**
-**/editSessions.log
-**/output_*/**
-
-**/pulse/cookie
-**/qBittorrent/rss/**
-**/obs-studio/logs/**
-**/obs-studio/profiler_data/**
-**/YandexMusic/Cache/**
 **/anytype/data/**
+**/anytype/common/**
+**/Code/Service Worker/**
 
-**/*.journal
-**/*.old
-**/*.bak
-**/index-dir/**
-**/Leveldb/**
-
+# === Полное исключение "шумных" папок приложений (если репозиторий публичный) ===
+# Браузеры и мессенджеры хранят тут терабайты кэша и сессии авторизации.
+# Если хочешь бэкапить только их конфиги — лучше прописать пути к конкретным файлам настроек.
+chromium/
+discord/
+htop/

@@ -4,14 +4,10 @@
     "telemetry.devDeviceId": "2fd69e66-4bde-4f0c-9b01-c5d81d5d98e3",
     "backupWorkspaces": {
         "workspaces": [],
-        "folders": [
-            {
-                "folderUri": "file:///home/gleb/Study/websites/portfolio"
-            }
-        ],
+        "folders": [],
         "emptyWindows": [
             {
-                "backupFolder": "1771742135336"
+                "backupFolder": "1775393947148"
             }
         ]
     },
@@ -23,33 +19,35 @@
             "file:///home/gleb/Study/websites/first-site": "__default__profile__",
             "file:///home/gleb/Study/websites/portfolio": "__default__profile__"
         },
-        "emptyWindows": {}
+        "emptyWindows": {
+            "1775393947148": "__default__profile__"
+        }
     },
     "theme": "vs-dark",
-    "themeBackground": "#1f1f1f",
+    "themeBackground": "#121314",
     "windowSplash": {
         "zoomLevel": 0,
         "baseTheme": "vs-dark",
         "colorInfo": {
-            "foreground": "#cccccc",
-            "background": "#1f1f1f",
-            "editorBackground": "#1f1f1f",
-            "titleBarBackground": "#181818",
-            "titleBarBorder": "#2b2b2b",
-            "activityBarBackground": "#181818",
-            "activityBarBorder": "#2b2b2b",
-            "sideBarBackground": "#181818",
-            "sideBarBorder": "#2b2b2b",
-            "statusBarBackground": "#181818",
-            "statusBarBorder": "#2b2b2b",
-            "statusBarNoFolderBackground": "#1f1f1f"
+            "foreground": "#bfbfbf",
+            "background": "#121314",
+            "editorBackground": "#121314",
+            "titleBarBackground": "#191a1b",
+            "titleBarBorder": "#2a2b2c",
+            "activityBarBackground": "#191a1b",
+            "activityBarBorder": "#2a2b2c",
+            "sideBarBackground": "#191a1b",
+            "sideBarBorder": "#2a2b2c",
+            "statusBarBackground": "#191a1b",
+            "statusBarBorder": "#2a2b2c",
+            "statusBarNoFolderBackground": "#191a1b"
         },
         "layoutInfo": {
             "sideBarSide": "left",
             "editorPartMinWidth": 220,
-            "titleBarHeight": 42,
+            "titleBarHeight": 50,
             "activityBarWidth": 48,
-            "sideBarWidth": 201,
+            "sideBarWidth": 0,
             "auxiliaryBarWidth": 0,
             "statusBarHeight": 22,
             "windowBorder": false
@@ -57,15 +55,14 @@
     },
     "windowsState": {
         "lastActiveWindow": {
-            "folder": "file:///home/gleb/Study/websites/portfolio",
-            "backupPath": "/home/gleb/.config/Code/Backups/5750c3b1020e7f94552b548388eaa46d",
+            "backupPath": "/home/gleb/.config/Code/Backups/1775393947148",
             "uiState": {
                 "mode": 0,
                 "x": 0,
                 "y": 0,
-                "width": 683,
-                "height": 740,
-                "zoomLevel": -1
+                "width": 677,
+                "height": 364,
+                "zoomLevel": -2
             }
         },
         "openedWindows": []

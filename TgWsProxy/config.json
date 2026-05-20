@@ -1,0 +1,19 @@
+{
+  "host": "127.0.0.1",
+  "port": 1443,
+  "secret": "bf2f8aed3f8738536b1e2eb51de48571",
+  "dc_ip": [
+    "2:149.154.167.220",
+    "4:149.154.167.220"
+  ],
+  "verbose": false,
+  "buf_kb": 256,
+  "pool_size": 4,
+  "log_max_mb": 5.0,
+  "check_updates": true,
+  "cfproxy": true,
+  "cfproxy_priority": true,
+  "cfproxy_user_domain": "",
+  "appearance": "auto",
+  "cfproxy_worker_domain": ""
+}

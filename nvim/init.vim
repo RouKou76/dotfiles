@@ -14,8 +14,9 @@ Plug 'hrsh7th/cmp-path'
 Plug 'L3MON4D3/LuaSnip'
 Plug 'saadparwaiz1/cmp_luasnip'
 
-call plug#end()
+Plug 'elixir-editors/vim-elixir'
 
+call plug#end()
 
 " ===========================
 " Клавиши
