@@ -21,7 +21,10 @@ dconf/user
 **/Leveldb/**
 
 # === Базы данных, локальные хранилища и стейты ===
+**/omniroute/db_backups/**
 **/*.db
+**/*.sqlite-shm
+**/*.sqlite-wal
 **/*.db-shm
 **/*.db-wal
 **/*.ldb
