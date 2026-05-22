@@ -23,6 +23,7 @@ dconf/user
 # === Базы данных, локальные хранилища и стейты ===
 **/omniroute/db_backups/**
 **/*.db
+**/*.sqlite
 **/*.sqlite-shm
 **/*.sqlite-wal
 **/*.db-shm
