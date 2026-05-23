@@ -1,0 +1,15 @@
+<application>
+  <component name="DimensionService">
+    <location key="WELCOME_SCREEN.0.0.1366.768" x="683" y="370" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="683" y="398" width="1366" height="740" key="WELCOME_SCREEN" timestamp="1779521053539">
+      <screen x="0" y="0" width="1366" height="768" />
+    </state>
+    <state x="683" y="398" width="1366" height="740" key="WELCOME_SCREEN/0.0.1366.768" timestamp="1779521053539" />
+    <state x="688" y="36" width="670" height="724" key="com.android.tools.idea.devicemanagerv2.DeviceManagerWelcomeScreenFrame" timestamp="1779521065804">
+      <screen x="0" y="0" width="1366" height="768" />
+    </state>
+    <state x="688" y="36" width="670" height="724" key="com.android.tools.idea.devicemanagerv2.DeviceManagerWelcomeScreenFrame/0.0.1366.768" timestamp="1779521065804" />
+  </component>
+</application>
