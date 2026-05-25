@@ -1,6 +1,6 @@
 #!/bin/zsh
 export ANTHROPIC_BASE_URL="http://localhost:20128/v1"
-export ANTHROPIC_AUTH_TOKEN=sk-d3d2d1e33c4ff1ae-2c662a-8009c981
+export ANTHROPIC_AUTH_TOKEN=sk-d3d2d1e33c4ff1ae-e6a32d-8faf1498
 unset ANTHROPIC_API_KEY
 export ANTHROPIC_MODEL="kr/claude-sonnet-4.5"
 export ANTHROPIC_SMALL_FAST_MODEL="kr/claude-sonnet-4.5"
