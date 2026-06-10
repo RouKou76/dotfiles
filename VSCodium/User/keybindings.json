@@ -7,5 +7,17 @@
   {
     "command": "workbench.action.files.saveFiles",
     "key": "ctrl+s"
+  },
+  {
+    "key": "ctrl+\\",
+    "command": "-workbench.action.splitEditor"
+  },
+  {
+    "key": "ctrl+\\",
+    "command": "toggleVim"
+  },
+  {
+    "key": "ctrl+[Backquote]",
+    "command": "workbench.action.terminal.toggleTerminal"
   }
 ]

@@ -2,14 +2,18 @@
   <component name="DimensionService">
     <location key="WELCOME_SCREEN.0.0.1366.768" x="683" y="370" />
   </component>
+  <component name="WindowManager">
+    <frame x="680" y="39" width="685" height="718" />
+  </component>
   <component name="WindowStateApplicationService">
-    <state x="683" y="398" width="1366" height="740" key="WELCOME_SCREEN" timestamp="1779521053539">
+    <state x="683" y="398" width="1366" height="740" key="WELCOME_SCREEN" timestamp="1779770245722">
       <screen x="0" y="0" width="1366" height="768" />
     </state>
-    <state x="683" y="398" width="1366" height="740" key="WELCOME_SCREEN/0.0.1366.768" timestamp="1779521053539" />
-    <state x="688" y="36" width="670" height="724" key="com.android.tools.idea.devicemanagerv2.DeviceManagerWelcomeScreenFrame" timestamp="1779521065804">
+    <state x="683" y="398" width="1366" height="740" key="WELCOME_SCREEN/0.0.1366.768" timestamp="1779770245722" />
+    <state x="688" y="36" width="670" height="724" key="com.android.tools.idea.devicemanagerv2.DeviceManagerWelcomeScreenFrame" timestamp="1779770245939">
       <screen x="0" y="0" width="1366" height="768" />
     </state>
-    <state x="688" y="36" width="670" height="724" key="com.android.tools.idea.devicemanagerv2.DeviceManagerWelcomeScreenFrame/0.0.1366.768" timestamp="1779521065804" />
+    <state x="688" y="36" width="670" height="724" key="com.android.tools.idea.devicemanagerv2.DeviceManagerWelcomeScreenFrame/0.0.1366.768" timestamp="1779770245939" />
+    <state x="688" y="36" width="670" height="724" key="com.android.tools.idea.devicemanagerv2.DeviceManagerWelcomeScreenFrame/0.28.1366.740" timestamp="1779677625188" />
   </component>
 </application>

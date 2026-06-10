@@ -1,13 +1,37 @@
 <application>
   <component name="ActionsLocalSummary">
+    <e n="Android.AdbDevicePairing">
+      <i c="2" l="1779637787393" />
+    </e>
+    <e n="RedesignedRunConfigurationSelector">
+      <i c="1" l="1780320325194" />
+    </e>
     <e n="WelcomeScreen.RunDeviceManager2">
-      <i c="1" l="1779521043927" />
+      <i c="5" l="1779769995418" />
+    </e>
+    <e n="com.android.tools.idea.devicemanagerv2.ColdBootAction">
+      <i c="1" l="1779612781156" />
+    </e>
+    <e n="com.android.tools.idea.devicemanagerv2.DeleteAction">
+      <i c="1" l="1779637803493" />
     </e>
     <e n="com.android.tools.idea.devicemanagerv2.DeviceManagerPanel$toAnAction$2">
-      <i c="1" l="1779521047397" />
+      <i c="4" l="1779769997588" />
+    </e>
+    <e n="com.intellij.notification.impl.ui.NotificationComponent$MyActionGroup">
+      <i c="1" l="1780320944864" />
+    </e>
+    <e n="com.intellij.openapi.externalSystem.util.ExternalSystemUtil$6">
+      <i c="1" l="1780321009124" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="1" l="1780320942165" />
     </e>
     <e n="com.intellij.openapi.wm.impl.welcomeScreen.WelcomeScreenComponentFactory$4">
       <i c="1" l="1779518551746" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$ShowOptionsAction">
+      <i c="2" l="1780321006198" />
     </e>
   </component>
 </application>

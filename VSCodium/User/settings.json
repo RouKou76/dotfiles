@@ -1,5 +1,4 @@
 {
-  "breadcrumbs.enabled": false,
   "clangd.arguments": [
     "--clang-tidy",
     "--inlay-hints=false"
@@ -11,7 +10,6 @@
   "editor.formatOnSave": true,
   "editor.formatOnType": true,
   "editor.inlayHints.enabled": "off",
-  "editor.minimap.enabled": false,
   "editor.mouseWheelZoom": true,
   "editor.renderControlCharacters": false,
   "editor.scrollbar.horizontal": "hidden",
@@ -29,19 +27,14 @@
   "terminal.integrated.fontFamily": "'Maple Mono', 'SymbolsNerdFont'",
   "update.mode": "none",
   "vsicons.dontShowNewVersionMessage": true,
-  "window.menuBarVisibility": "toggle",
   "window.titleBarStyle": "custom",
-  "workbench.activityBar.location": "hidden",
   "workbench.colorTheme": "Gruvbox Dark Hard",
   "workbench.editor.limit.enabled": true,
   "workbench.editor.limit.perEditorGroup": true,
   "workbench.editor.limit.value": 10,
-  "workbench.editor.showTabs": "none",
   "workbench.iconTheme": "gruvbox-material-icon-theme",
-  "workbench.layoutControl.enabled": false,
   "workbench.layoutControl.type": "menu",
   "workbench.startupEditor": "none",
-  "workbench.statusBar.visible": false,
   "zig.checkForUpdate": false,
   "zig.path": "zig",
   "zig.revealOutputChannelOnFormattingError": false,
@@ -49,5 +42,12 @@
   "zig.zls.enableArgumentPlaceholders": false,
   "zig.zls.enableBuildOnSave": true,
   "zig.zls.enableInlayHints": false,
-  "zig.zls.path": "zls"
+  "zig.zls.path": "zls",
+  "workbench.layoutControl.enabled": false,
+  "workbench.browser.showInTitleBar": true,
+  "vim.enableNeovim": true,
+  "vim.neovimConfigPath": "~/.config/nvim/init.vim",
+  "vim.neovimUseConfigFile": true,
+  "vim.neovimPath": "/usr/bin/nvim",
+  "git.autofetch": true
 }

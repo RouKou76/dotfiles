@@ -1,10 +1,10 @@
 {
 	"uuid": "9b863a08-c0b8-44fb-bb97-eaf08f5b0b09",
 	"deviceId": "d44bcd1b6d03fc1b50a19d2db4713ab917a669654944215586574d08a9329ce6",
-	"deviceSoftwareRevision": "fd8a2fa49c1760aa9b9aaa2c9b223df7",
+	"deviceSoftwareRevision": "f2876df0413b0132a0465bd8b034dcc2",
 	"hasRecentlyLaunched": true,
 	"deviceCpuRevision": "061a365465c106646da6efcaa679c612",
-	"version": "5.102.0",
-	"tracksAvailabilityUpdatedAt": 1779259228031,
-	"repositoryMetaUpdatedAt": 1779190389041
+	"version": "5.104.2",
+	"tracksAvailabilityUpdatedAt": 1781022954024,
+	"repositoryMetaUpdatedAt": 1781022946047
 }

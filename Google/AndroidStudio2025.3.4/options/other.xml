@@ -1,11 +1,24 @@
 <application>
+  <component name="FileEditorProviderManager"><![CDATA[{}]]></component>
   <component name="NotRoamableUiSettings">
     <option name="fontSize" value="16.0" />
     <option name="presentationModeIdeScale" value="1.75" />
   </component>
   <component name="PropertyService"><![CDATA[{
   "keyToString": {
+    "LAST_CALCULATED_COLOR_INDEX_KEY": "6",
+    "RunOnceActivity.TerminalFontSettingsService.fixStoredNonMonospacedFonts": "true",
+    "RunOnceActivity.TerminalOptionsProvider.migration.2025.1.1": "true",
+    "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
+    "RunOnceActivity.cache.folding.model.on.disk.true": "true",
+    "RunOnceActivity.cidr.test.framework.showIndexingAsTask": "true",
+    "RunOnceActivity.cidr.test.roots.only": "true",
+    "RunOnceActivity.git.modal.commit.toggle": "true",
+    "RunOnceActivity.reset.auto.reparse.settings.to.default": "true",
+    "RunOnceActivity.set.chat.model.provider.canary4": "true",
     "ask.about.ctrl.y.shortcut.v2": "true",
+    "build.toolwindow.Sync.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "com.google.aiplugin.rag.indexer.implementation": "com.google.aiplugin.rag.bm25.CrawlerBm25Indexer/v3",
     "experimental.ui.first.switch": "true",
     "experimental.ui.used.version": "253.32098.37.2534.15336583",
     "fileTypeChangedCounter": "1",
@@ -13,10 +26,16 @@
     "fontSizeToResetEditor": "13.0",
     "got.it.tooltip.Plugins Auto-Update": "1",
     "ide.islands.ab3": "true",
+    "ignore.agent.mode": "true",
     "input.method.disabler.muted": "true",
+    "installed.kotlin.plugin.version": "253.32098.37.2534.15336583-AS",
     "migrate.android.sdk.path.to.roamable.storage": "false",
+    "migrated.non.roamable.values.from.general.settings": "true",
     "previousColorScheme": "_@user_Islands Dark",
     "registry.to.advanced.settings.migration.build": "AI-253.32098.37.2534.15336583",
+    "studio.activity.count": "7",
+    "studio.ml.bot.history.legacySessionRestored": "true",
+    "terminal.gen.one.option.visible": "false",
     "terminal.is.new.user": "true"
   },
   "keyToStringList": {
