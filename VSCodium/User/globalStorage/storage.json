@@ -1,12 +1,15 @@
 {
     "telemetry.sqmId": "",
     "telemetry.machineId": "17f68f793a15c34741d95ae35eb9433791d5bd1ff1171b8cbac9df747f83539f",
-    "telemetry.devDeviceId": "2fd69e66-4bde-4f0c-9b01-c5d81d5d98e3",
+    "telemetry.devDeviceId": "7179f629-bffa-4a30-900e-4c53e83a0b75",
     "backupWorkspaces": {
         "workspaces": [],
         "folders": [
             {
                 "folderUri": "file:///home/gleb/ITB/bdView"
+            },
+            {
+                "folderUri": "file:///home/gleb/HotelApp"
             }
         ],
         "emptyWindows": []
@@ -16,24 +19,51 @@
         "workspaces": {
             "file:///home/gleb/ITB": "__default__profile__",
             "file:///home/gleb/ITB/bdView": "__default__profile__",
-            "file:///home/gleb/bdView": "__default__profile__"
+            "file:///home/gleb/bdView": "__default__profile__",
+            "file:///home/gleb/marat_dotfiles/scripts": "__default__profile__",
+            "file:///home/gleb/HotelApp": "__default__profile__"
         },
         "emptyWindows": {}
     },
     "windowsState": {
         "lastActiveWindow": {
-            "folder": "file:///home/gleb/ITB/bdView",
-            "backupPath": "/home/gleb/.config/VSCodium/Backups/e35cc7719fa501fac769353717d9c71f",
+            "folder": "file:///home/gleb/HotelApp",
+            "backupPath": "/home/gleb/.config/VSCodium/Backups/4ea486cf2d2e1ede9c4a9aaa47746a1a",
             "uiState": {
                 "mode": 0,
                 "x": 0,
                 "y": 0,
-                "width": 1366,
-                "height": 768,
+                "width": 683,
+                "height": 740,
                 "zoomLevel": -2
             }
         },
-        "openedWindows": []
+        "openedWindows": [
+            {
+                "folder": "file:///home/gleb/ITB/bdView",
+                "backupPath": "/home/gleb/.config/VSCodium/Backups/e35cc7719fa501fac769353717d9c71f",
+                "uiState": {
+                    "mode": 0,
+                    "x": 0,
+                    "y": 0,
+                    "width": 1366,
+                    "height": 768,
+                    "zoomLevel": -2
+                }
+            },
+            {
+                "folder": "file:///home/gleb/HotelApp",
+                "backupPath": "/home/gleb/.config/VSCodium/Backups/4ea486cf2d2e1ede9c4a9aaa47746a1a",
+                "uiState": {
+                    "mode": 0,
+                    "x": 0,
+                    "y": 0,
+                    "width": 683,
+                    "height": 740,
+                    "zoomLevel": -2
+                }
+            }
+        ]
     },
     "theme": "vs-dark",
     "themeBackground": "#121314",
@@ -78,7 +108,15 @@
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": false
                 },
+                "50b89140ddd42c2f3681a50f7d04e604": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
                 "dc13cb2a83264e1bbbe5e010b16ec056": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "86fcafe60cadb1d5b76d1a16aaf5a5c5": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": false
                 }

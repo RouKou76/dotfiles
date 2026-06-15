@@ -49,5 +49,8 @@
   "vim.neovimConfigPath": "~/.config/nvim/init.vim",
   "vim.neovimUseConfigFile": true,
   "vim.neovimPath": "/usr/bin/nvim",
-  "git.autofetch": true
+  "git.autofetch": true,
+  "workbench.editorAssociations": {
+    "*.pdf": "default"
+  }
 }
