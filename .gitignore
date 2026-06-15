@@ -6,6 +6,7 @@ dconf/user
 
 # === Кэш браузеров, Electron-приложений и VS Code ===
 **/Cache/**
+**/cache/**
 **/Cache_*/**
 **/CacheStorage/**
 **/Code Cache/**
