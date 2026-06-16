@@ -9,7 +9,7 @@
                 "folderUri": "file:///home/gleb/ITB/bdView"
             },
             {
-                "folderUri": "file:///home/gleb/HotelApp"
+                "folderUri": "file:///home/gleb/test/glamping-monorepo"
             }
         ],
         "emptyWindows": []
@@ -21,20 +21,21 @@
             "file:///home/gleb/ITB/bdView": "__default__profile__",
             "file:///home/gleb/bdView": "__default__profile__",
             "file:///home/gleb/marat_dotfiles/scripts": "__default__profile__",
-            "file:///home/gleb/HotelApp": "__default__profile__"
+            "file:///home/gleb/HotelApp": "__default__profile__",
+            "file:///home/gleb/test/glamping-monorepo": "__default__profile__"
         },
         "emptyWindows": {}
     },
     "windowsState": {
         "lastActiveWindow": {
-            "folder": "file:///home/gleb/HotelApp",
-            "backupPath": "/home/gleb/.config/VSCodium/Backups/4ea486cf2d2e1ede9c4a9aaa47746a1a",
+            "folder": "file:///home/gleb/ITB/bdView",
+            "backupPath": "/home/gleb/.config/VSCodium/Backups/e35cc7719fa501fac769353717d9c71f",
             "uiState": {
                 "mode": 0,
                 "x": 0,
                 "y": 0,
-                "width": 683,
-                "height": 740,
+                "width": 1366,
+                "height": 768,
                 "zoomLevel": -2
             }
         },
@@ -52,14 +53,14 @@
                 }
             },
             {
-                "folder": "file:///home/gleb/HotelApp",
-                "backupPath": "/home/gleb/.config/VSCodium/Backups/4ea486cf2d2e1ede9c4a9aaa47746a1a",
+                "folder": "file:///home/gleb/test/glamping-monorepo",
+                "backupPath": "/home/gleb/.config/VSCodium/Backups/e0e5aaec0886738dfb5cbc4e1efddd6d",
                 "uiState": {
                     "mode": 0,
                     "x": 0,
                     "y": 0,
-                    "width": 683,
-                    "height": 740,
+                    "width": 1366,
+                    "height": 768,
                     "zoomLevel": -2
                 }
             }
@@ -89,7 +90,7 @@
             "editorPartMinWidth": 220,
             "titleBarHeight": 50,
             "activityBarWidth": 48,
-            "sideBarWidth": 253,
+            "sideBarWidth": 300,
             "auxiliaryBarWidth": 0,
             "statusBarHeight": 22,
             "windowBorder": false
@@ -97,7 +98,7 @@
     },
     "windowSplashWorkspaceOverride": {
         "layoutInfo": {
-            "sideBarWidth": 253,
+            "sideBarWidth": 300,
             "auxiliaryBarWidth": 241,
             "workspaces": {
                 "7ea54c5440ee4d24ac79433863ee20ae": {
@@ -112,11 +113,15 @@
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": false
                 },
+                "86fcafe60cadb1d5b76d1a16aaf5a5c5": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
                 "dc13cb2a83264e1bbbe5e010b16ec056": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": false
                 },
-                "86fcafe60cadb1d5b76d1a16aaf5a5c5": {
+                "d2b5164f4dd2afe47761deb847e5cbaa": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": false
                 }

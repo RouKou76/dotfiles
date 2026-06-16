@@ -52,5 +52,9 @@
   "git.autofetch": true,
   "workbench.editorAssociations": {
     "*.pdf": "default"
+  },
+  "editor.unicodeHighlight.includeComments": false,
+  "editor.unicodeHighlight.allowedLocales": {
+    "ru": true
   }
 }
