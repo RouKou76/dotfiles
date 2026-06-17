@@ -10,10 +10,9 @@
   "buf_kb": 256,
   "pool_size": 4,
   "log_max_mb": 5.0,
-  "check_updates": true,
+  "check_updates": false,
   "cfproxy": true,
-  "cfproxy_priority": true,
-  "cfproxy_user_domain": "",
-  "appearance": "auto",
-  "cfproxy_worker_domain": ""
+  "cfproxy_user_domain": [],
+  "cfproxy_worker_domain": [],
+  "appearance": "auto"
 }
