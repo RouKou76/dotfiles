@@ -36,3 +36,5 @@
 [user]
 	email = "smirnovg2005@gmail.com"
 	name = "gleb"
+[push]
+	autoSetupRemote = true
