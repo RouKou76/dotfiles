@@ -32,8 +32,8 @@
       "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
     },
     "cpu": {
-      "format": "<span foreground='#98971A'> </span> {usage}%",
-      "format-alt": "<span foreground='#98971A'> </span> {avg_frequency} GHz",
+      "format": "<span foreground='#98971A'> </span>{usage}%",
+      "format-alt": "<span foreground='#98971A'> </span>{avg_frequency} GHz",
       "interval": 2,
       "on-click-right": "hyprctl dispatch exec '[float; center; size 950 650] kitty --override font_size=14 --title float_kitty btop'"
     },
@@ -102,16 +102,9 @@
         "7": "7",
         "8": "8",
         "9": "9",
-        "sort-by-number": true
       },
-      "on-click": "activate"
-      //"persistent-workspaces": {
-        //"1": [],
-        //"2": [],
-        //"3": [],
-        //"4": [],
-        //"5": []
-      //}
+      "on-click": "activate",
+      "sort-by": "number"
     },
     "layer": "top",
     "margin-bottom": 0,

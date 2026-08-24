@@ -14,5 +14,8 @@
   "cfproxy": true,
   "cfproxy_user_domain": [],
   "cfproxy_worker_domain": [],
-  "appearance": "auto"
+  "appearance": "auto",
+  "ws_keepalive_interval": 30,
+  "force_test_dc": false,
+  "language": "en"
 }
