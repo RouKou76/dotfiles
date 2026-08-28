@@ -56,6 +56,8 @@ x-scheme-handler/http=zen.desktop;zen-beta.desktop;
 x-scheme-handler/https=zen.desktop;zen-beta.desktop;
 x-scheme-handler/mailto=zen-beta.desktop
 x-scheme-handler/unknown=zen-beta.desktop
+x-scheme-handler/tg=userapp-AyuGram Desktop-3DNWU3.desktop;
+x-scheme-handler/tonsite=userapp-AyuGram Desktop-GMMVU3.desktop;
 
 [Default Applications]
 application/*tar=org.gnome.FileRoller.desktop
@@ -117,5 +119,7 @@ x-scheme-handler/mailto=zen-beta.desktop
 x-scheme-handler/unknown=zen-beta.desktop
 x-scheme-handler/anytype=anytype.desktop
 x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/tg=userapp-AyuGram Desktop-3DNWU3.desktop
+x-scheme-handler/tonsite=userapp-AyuGram Desktop-GMMVU3.desktop
 
 [Removed Associations]

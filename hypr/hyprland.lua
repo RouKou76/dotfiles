@@ -159,6 +159,13 @@ hl.bind(
     -- hl.dsp.exec_cmd("[float; size 600 736] tg-ws-proxy & Telegram")
 )
 
+-- AyuGram
+hl.bind(
+    mainMod .. " + ALT + T",
+    hl.dsp.exec_cmd("[float; size 600 736] AyuGram")
+    -- hl.dsp.exec_cmd("[float; size 600 736] tg-ws-proxy & Telegram")
+)
+
 -- LocalSend
 hl.bind(
     mainMod .. " + S",

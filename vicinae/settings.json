@@ -23,6 +23,9 @@
    "telemetry": {
       "system_info": false
    },
+   "favorites": [
+      "applications:Happ"
+   ],
    "providers": {
       "clipboard": {
          "preferences": {
